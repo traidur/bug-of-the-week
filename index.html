@@ -7,8 +7,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <style>
     :root {
-      --accent: #006110;
-      --accent-dark: #00500d;
+      --accent: #065c00;
+      --accent-dark: #054b00;
       --bg: #f4f6f9;
       --surface: #ffffff;
       --border: #e1e5eb;
@@ -249,6 +249,42 @@
     .loading { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.9rem; }
     .hint { font-size: 0.7rem; color: #94a3b8; margin-top: 3px; }
   </style>
+  <style>
+      body, html { background: #0d1117; color: #c9d1d9; font-family: 'Courier New', monospace; }
+      .app-header { background: #161b22; border-bottom: 1px solid #065c00; }
+      .app-header h1 { color: #065c00; font-family: 'Courier New', monospace; letter-spacing: 0.05em; }
+      .identity-wrap { color: #8b949e; }
+      .identity-wrap input { background: #0d1117; border-color: #30363d; color: #c9d1d9; font-family: 'Courier New', monospace; }
+      nav { background: #161b22; border-bottom: 1px solid #30363d; }
+      nav button { color: #8b949e; font-family: 'Courier New', monospace; }
+      nav button:hover { color: #065c00; background: rgba(255,255,255,0.03); }
+      nav button.active { color: #065c00; border-bottom-color: #065c00; }
+      .card { background: #161b22; border: 1px solid #30363d; border-radius: 4px; box-shadow: none; }
+      .add-form { background: #161b22; border-color: #30363d; border-radius: 4px; }
+      .field-group input { background: #0d1117; border-color: #30363d; color: #c9d1d9; border-radius: 4px; font-family: 'Courier New', monospace; }
+      .field-group input:focus { border-color: #065c00; }
+      .field-group label { color: #065c00; font-family: 'Courier New', monospace; }
+      .btn { background: transparent; border: 1px solid #065c00; color: #065c00; border-radius: 4px; font-family: 'Courier New', monospace; }
+      .btn:hover { background: #065c00; color: #0d1117; }
+      .btn.ghost { border-color: #30363d; color: #8b949e; }
+      .btn.ghost:hover { border-color: #8b949e; background: transparent; color: #c9d1d9; }
+      .btn.danger { border-color: #f85149; color: #f85149; background: transparent; }
+      .btn.danger:hover { background: #f85149; color: white; }
+      .tally-bar { background: #21262d; }
+      .tally-bar-fill { background: #065c00; }
+      .item-card.my-pick { border-color: #065c00; }
+      .item-card:hover:not(.locked) { border-color: #065c00; box-shadow: none; }
+      .item-img-wrap { filter: grayscale(20%) contrast(1.1); }
+      .alert.info { background: #161b22; border-color: #1f6feb; color: #58a6ff; }
+      .alert.ok   { background: #161b22; border-color: #238636; color: #3fb950; }
+      .alert.err  { background: #161b22; border-color: #da3633; color: #f85149; }
+      .alert.warn { background: #161b22; border-color: #9e6a03; color: #d29922; }
+      .result-modal-inner { background: #161b22; border: 1px solid #30363d; }
+      .result-modal-name { color: #065c00; }
+      .voters-line { color: #8b949e; }
+      .loading { color: #8b949e; }
+      .empty { color: #8b949e; }
+    </style>
 </head>
 <body>
 
